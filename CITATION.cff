@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this specification in published work, please cite the paper below."
+title: "CL03 specification"
+type: dataset
+authors:
+  - family-names: "Lozada"
+    given-names: "Richard P."
+    orcid: "https://orcid.org/0009-0001-3899-4376"
+    affiliation: "Ateneo de Manila University"
+repository-code: "https://github.com/Ateneo-BUILD/CL03"
+license: CC-BY-4.0
+preferred-citation:
+  type: report
+  title: "Offline Philippine National ID Verification: Workflow and Assessment Framework"
+  authors:
+    - family-names: "Ilagan"
+      given-names: "Joseph Benjamin R."
+      orcid: "https://orcid.org/0000-0002-3748-6468"
+      affiliation: "Ateneo de Manila University"
+    - family-names: "Lozada"
+      given-names: "Richard P."
+      orcid: "https://orcid.org/0009-0001-3899-4376"
+      affiliation: "Ateneo de Manila University"
+    - family-names: "Ilagan"
+      given-names: "Jose Ramon S."
+      orcid: "https://orcid.org/0000-0002-2111-3675"
+      affiliation: "Ateneo de Manila University"
+  institution:
+    name: "SSRN"
+  year: 2026
+  url: "https://ssrn.com/abstract=7690358"
