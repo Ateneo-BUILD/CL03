@@ -126,6 +126,19 @@ The licence covers the specification and nothing else:
 - The [code of conduct](CODE_OF_CONDUCT.md) is adapted from the Contributor
   Covenant, which that file credits.
 
+## Citing this work
+
+If you use CL03 in published work, please cite the paper that describes the
+offline verification workflow built on it:
+
+> Ilagan, J. B. R., Lozada, R. P., & Ilagan, J. R. S. (2026). *Offline
+> Philippine National ID Verification: Workflow and Assessment Framework*.
+> SSRN. https://ssrn.com/abstract=7690358
+
+[CITATION.cff](CITATION.cff) carries the same reference in a form that
+citation tools read. If you copy or adapt the specification itself, the
+credit line under [Licence](#licence) is still required.
+
 ## Contributing
 
 Questions, corrections and proposals are welcome.
